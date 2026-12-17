@@ -20,7 +20,7 @@ If you see "unidentified developer" or "is damaged and can't be opened", do not 
 With the `.dmg` open, run this in Terminal:
 
 ```bash
-codesign -dv "/Volumes/PassVault 0.1.1/PassVault.app" 2>&1 | grep TeamIdentifier
+codesign -dv "/Volumes/PassVault 0.2.0/PassVault.app" 2>&1 | grep TeamIdentifier
 ```
 
 It must print `TeamIdentifier=6YQ436K769`. If it does not, do not install.
